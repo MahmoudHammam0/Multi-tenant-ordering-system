@@ -1,0 +1,17 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+db.sqlite3
+media/
+
+# Environment
+.env
+.venv
+
+# Docker
+db_data/
